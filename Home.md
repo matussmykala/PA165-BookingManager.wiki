@@ -11,4 +11,4 @@ There is also administrator role. Administrator can find customers who have some
 
 ### Class diagram
 
-![](https://github.com/matussmykala/PA165-BookingManager/blob/master/UML/Class%20Diagram1.jpg)
+![](https://github.com/matussmykala/PA165-BookingManager/blob/master/UML/ClassDiagram.jpg)
